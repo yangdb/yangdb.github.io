@@ -336,6 +336,6 @@ redirect_from:
   <h2 class="homepage-section__title"><i class="fas fa-users"></i> 学术服务</h2>
   <ul class="service-list">
     <li><i class="fas fa-pen-nib"></i><strong>Reviewer：</strong>CVPR, ICCV, ECCV, ICLR, AAAI, ACM MM, IJCAI ...</li>
-    <li><i class="fas fa-chair"></i><strong>Area Chair：</strong>ICME</li>
+    <li><i class="fas fa-chair"></i><strong>Area Chair：</strong>ACM MM, ICME</li>
   </ul>
 </section>
